@@ -18,6 +18,9 @@ image:
 - Anyone can be affected by it
 - There are ways to cope
 
+> There's a newer version of this, with sources and worksheets, in my free field guide: [imposter syndrome in cyber security](https://selfpwning.com/imposter-syndrome/).
+{: .prompt-tip }
+
 > This write-up follows my presentation at BSides Ljubljana.
 {: .prompt-info }
 
@@ -143,7 +146,6 @@ There are various techniques to help manage these feelings, but finding what wor
 
 ## Further reading
 
-- [Self Pwning - Imposter Syndrome](https://selfpwning.com/imposter-syndrome/)
 - [Bupa – Imposter Syndrome](https://www.bupa.co.uk/business/news-and-information/imposter-syndrome)
 - [Nuffield Health – Imposter Syndrome Signs, Symptoms & Treatments](https://www.nuffieldhealth.com/article/imposter-syndrome-signs-symptoms-treatments)
 - [BMA – Imposter Syndrome](https://www.bma.org.uk/advice-and-support/your-wellbeing/insight-and-advice/first-times-in-medicine/imposter-syndrome)

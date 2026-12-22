@@ -51,9 +51,9 @@ imposter/tcp   open   self-doubt v2.0
 
 It's split into three parts:
 
-- **Stress & anxiety:** why cyber is exposed (rated by severity, like a report finding 😜), the signs to look out for, a grounding exercise for when anxiety spirals, and how to spot your triggers.
-- **Burnout:** how it's different from stress, why it's usually an organisational problem and not a personal failing, and a "go-bag" to help you recover.
-- **Imposter syndrome:** what it looks like in offence, defence and GRC, the BS List for challenging those thoughts, and the Cookie Jar for collecting evidence that you're better than you think.
+- **[Stress & anxiety](https://selfpwning.com/stress-and-anxiety/):** why cyber is exposed (rated by severity, like a report finding 😜), the signs to look out for, a grounding exercise for when anxiety spirals, and how to spot your triggers.
+- **[Burnout](https://selfpwning.com/burnout/):** how it's different from stress, why it's usually an organisational problem and not a personal failing, and a "go-bag" to help you recover.
+- **[Imposter syndrome](https://selfpwning.com/imposter-syndrome/):** what it looks like in offence, defence and GRC, the BS List for challenging those thoughts, and the Cookie Jar for collecting evidence that you're better than you think.
 
 ![A selection of pages from the guide: Signs of Stress, Stress vs. Burnout, Imposter Syndrome and The Cookie Jar](/assets/img/posts/self-pwning/pages.jpg){: w="1200" h="470" }
 _A few pages from the guide_
